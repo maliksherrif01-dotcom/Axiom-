@@ -1,0 +1,6 @@
+{
+  "name": "Axiom Quant AI - Research Agent & Backtesting Engine",
+  "description": "Institutional-grade quantitative research AI agent and algorithmic backtesting engine. Formulate alpha hypotheses, simulate strategy entry/exit rules on multi-asset historical datasets, compute risk metrics (Sharpe, Sortino, Max Drawdown), and audit strategies with autonomous AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
